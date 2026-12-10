@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: leadpilot
+      POSTGRES_PASSWORD: leadpilot
+      POSTGRES_DB: leadpilot
+    ports:
+      - '127.0.0.1:5432:5432'
+    volumes:
+      - leadpilot_pgdata:/var/lib/postgresql/data
+volumes:
+  leadpilot_pgdata:
